@@ -5,3 +5,5 @@ out/
 .idea/
 .devin/*.local.json
 node_modules/
+/backend/bin/
+/backend/.junie/mcp/mcp.json
